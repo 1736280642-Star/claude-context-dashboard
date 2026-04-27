@@ -2,7 +2,10 @@
 
 Claude Context Dashboard is a local-first dashboard for observing Claude-compatible `/v1/messages` traffic. It proxies message requests, streams responses back to the client, and visualizes token usage, active context window state, response latency, and context composition in real time.
 
-The project is designed for developers who want to understand how much context each turn consumes before shipping Claude-powered products, agents, or workflows.
+The project is de
+signed for developers who want to understand how much context each turn consumes before shipping Claude-powered products, agents, or workflows.
+<img width="841" height="1171" alt="image" src="https://github.com/user-attachments/assets/166aa030-4698-4d30-ae35-b73598fa0b3f" />
+
 
 ## What it shows
 
